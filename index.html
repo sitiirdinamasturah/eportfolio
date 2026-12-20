@@ -1,0 +1,1611 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="E-Portfolio of Siti Irdina Masturah binti Mohd Samsul — IoT Security Engineer pathway. CSA30203 Special Topics in Computer Network Security, UniSZA." />
+  <title>Irdina Masturah | IoT Security E-Portfolio</title>
+
+  <!-- Google Fonts: Quicksand (body/UI) + Playfair Display (headings) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       DECORATIVE FLOATING BLOBS (purely visual, aria-hidden)
+       ========================================================= -->
+  <div class="blob blob--1" aria-hidden="true"></div>
+  <div class="blob blob--2" aria-hidden="true"></div>
+  <div class="blob blob--3" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       STICKY NAVIGATION
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="nav__brand" href="#home" aria-label="Irdina — go to top">
+        <span class="nav__brand-mark">✿</span>
+        <span class="nav__brand-text">Irdina<span class="accent">.</span></span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a class="nav__link active" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#careers">Careers</a></li>
+        <li><a class="nav__link" href="#iot-security">IoT Security</a></li>
+        <li><a class="nav__link" href="#future">Future</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#plan">My Plan</a></li>
+        <li><a class="nav__link" href="#reflection">Reflection</a></li>
+        <li><a class="nav__link" href="#evidence">Evidence</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO
+         ========================================================= -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow">
+            <span class="eyebrow__line"></span>
+            CSA30203 &middot; Special Topics in Computer Network Security
+          </p>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="highlight">Siti Irdina Masturah</span>
+            <span class="hero__sparkle" aria-hidden="true">✦</span>
+          </h1>
+
+          <p class="hero__tagline">Bridging Embedded Systems, Web Technologies &amp; Network Security</p>
+
+          <p class="hero__intro">
+            A third-year student pursuing a <strong>Bachelor of Computer Science (Internet Computing) with Honours</strong> at Universiti Sultan Zainal Abidin (UniSZA).
+            I’m passionate about building smart IoT and web solutions that are not only functional &mdash; but <em>secure by design</em>.
+          </p>
+
+          <!-- Interactive status badges (toggle) -->
+          <div class="badge-group" aria-label="Status badges">
+            <button class="status-badge is-active" id="badge-intern" data-badge="intern" aria-pressed="true" title="Click to toggle">
+              <span class="status-badge__dot"></span>
+              <span class="status-badge__text">✨ Open for Internship 2026/2027</span>
+            </button>
+            <button class="status-badge" id="badge-goal" data-badge="goal" aria-pressed="false" title="Click to toggle">
+              <span class="status-badge__dot status-badge__dot--locked"></span>
+              <span class="status-badge__text">🔒 Future IoT Security Engineer</span>
+            </button>
+          </div>
+          <p class="badge-note" id="badge-note" aria-live="polite">
+            <span class="badge-note__icon">💬</span>
+            <span id="badge-note-text">Currently seeking an internship placement for 2026/2027 &mdash; ready to learn, contribute, and grow in IoT &amp; network security!</span>
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#about">
+              <span>Explore Portfolio</span>
+              <svg class="btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--outline" href="https://youtu.be/PFrpJMm45x8?si=IKiP8bM6Y04qHPwm" target="_blank" rel="noopener noreferrer">
+              <svg class="btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M10 8.5l5 3.5-5 3.5v-7z" fill="currentColor"/></svg>
+              <span>Watch Resume Video</span>
+            </a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="meta-chip"><span class="meta-chip__icon">🎓</span><span>UniSZA &middot; Internet Computing</span></div>
+            <div class="meta-chip"><span class="meta-chip__icon">🪪</span><span>Matric: 082103</span></div>
+            <div class="meta-chip"><span class="meta-chip__icon">📍</span><span>Johor, Malaysia</span></div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="profile-card">
+            <div class="profile-card__top">
+              <div class="profile-card__avatar">
+                <!-- Replace with your own photo: assets/images/profile.jpg -->
+                <img src="assets/images/profile.jpg" alt="Portrait of Siti Irdina Masturah" class="profile-card__photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="avatar-fallback" style="display:none;">
+                  <span class="avatar-fallback__initials">IM</span>
+                  <span class="avatar-fallback__hint">Drop photo at<br><code>assets/images/profile.jpg</code></span>
+                </div>
+              </div>
+              <div class="profile-card__status-pill">
+                <span class="pulse-dot" aria-hidden="true"></span> Third Year &middot; CGPA 3.58
+              </div>
+            </div>
+            <div class="profile-card__body">
+              <p class="profile-card__name">Siti Irdina Masturah</p>
+              <p class="profile-card__full">binti Mohd Samsul</p>
+              <p class="profile-card__role">Aspiring IoT Security Engineer</p>
+              <div class="profile-card__tags">
+                <span class="tag">IoT</span>
+                <span class="tag">Network Security</span>
+                <span class="tag">Web Dev</span>
+                <span class="tag">Embedded Systems</span>
+              </div>
+            </div>
+            <div class="profile-card__footer">
+              <div class="mini-stat">
+                <span class="mini-stat__value">3+</span>
+                <span class="mini-stat__label">Tech Domains</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat__value">5+</span>
+                <span class="mini-stat__label">Projects Built</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat__value">🏅</span>
+                <span class="mini-stat__label">Dean's List x2</span>
+              </div>
+            </div>
+          </div>
+          <!-- floating decorative cards -->
+          <div class="float-card float-card--a" aria-hidden="true">🔐 Secure by Design</div>
+          <div class="float-card float-card--b" aria-hidden="true">🌸 IoT + Security</div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <span class="scroll-hint__mouse"><span class="scroll-hint__wheel"></span></span>
+      </a>
+    </section>
+    <!-- =========================================================
+         a) ACADEMIC BACKGROUND, INTERESTS & CAREER DIRECTION
+         ========================================================= -->
+    <section class="section section--soft" id="about">
+      <div class="container">
+        <div class="section__header">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Section A</p>
+          <h2 class="section__title">Academic Background, Interests <span class="highlight">&amp; Career Direction</span></h2>
+          <p class="section__lead">A little about who I am, what I love building, and where I'm heading.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main card">
+            <div class="card__icon-badge">👩🏻‍💻</div>
+            <h3 class="card__title">Hello, nice to meet you!</h3>
+            <p>
+              I'm <strong>Siti Irdina Masturah binti Mohd Samsul</strong> (Matric: 082103), a third-year student pursuing a
+              <strong>Bachelor of Computer Science (Internet Computing) with Honours</strong> at
+              <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>.
+              I have maintained a <strong>CGPA of 3.58</strong> and received the <strong>Dean's List Award for two semesters</strong>.
+              My technical foundation includes Java, PHP, HTML, CSS, Bootstrap, Laravel, CodeIgniter 4, MySQL, XAMPP, and embedded IoT work with NodeMCU, OLED displays, buttons, LEDs, buzzers, and Arduino/ESP32. My programme has shaped me to think across the full stack &mdash; from how data travels across networks, to how web systems serve users, to how embedded devices interact with the physical world.
+            </p>
+            <p>
+              I'm proud to have earned the Dean's List for two semesters, a milestone that reflects my consistency and curiosity. Beyond academics, I serve as the Head of Welfare, Spirituality, and Safety Exco (Ketua Exco 3K: Kebajikan, Kerohanian dan Keselamatan) under the Persatuan Mahasiswa Fakulti Informatik dan Komputeran (PMFIK), UniSZA, where I look after student well-being and coordinate initiatives that keep our faculty community safe and supportive.
+            </p>
+            <p>
+              Through my studies, I have built hands-on experience in projects such as <strong>FunEdu</strong> (an IoT-based educational learning kit using NodeMCU, OLED displays, buttons, LEDs, and a buzzer), a <strong>Mental Health Website</strong>, and a <strong>Period-Tracking Application</strong>. I also developed web systems like <strong>CaseSim (Laravel 12)</strong>, <strong>MindStart</strong>, and <strong>Aura</strong>, and I am currently building my <strong>Smart Kindergarten Attendance &amp; Child Safety System</strong> FYP with IoT security in mind. Alongside projects, I actively take on leadership and volunteering roles&mdash;from PMFIK and programme management to teaching primary school students Tinkercad and basic technology concepts&mdash;which strengthen my teamwork, adaptability, and problem-solving.
+            </p>
+            <p>
+              Moving forward, I hope to continue developing my technical abilities and gain more experience in creating technology-based solutions that benefit society.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-pill">
+                <span class="highlight-pill__icon">🏅</span>
+                <div>
+                  <strong>Dean's List</strong>
+                  <span>2 semesters (Sem 2 &amp; Sem 4) &middot; UniSZA</span>
+                </div>
+              </div>
+              <div class="highlight-pill">
+                <span class="highlight-pill__icon">🤝</span>
+                <div>
+                  <strong>Ketua Exco 3K (Kebajikan, Kerohanian dan Keselamatan)</strong>
+                  <span>Persatuan Mahasiswa Fakulti Informatik dan Komputeran (PMFIK), UniSZA</span>
+                </div>
+              </div>
+              <div class="highlight-pill">
+                <span class="highlight-pill__icon">🎯</span>
+                <div>
+                  <strong>Program Director</strong>
+                  <span>Supporting student welfare &amp; community well-being</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="card card--accent">
+              <div class="card__icon-badge">🎓</div>
+              <h3 class="card__title">Academic Snapshot</h3>
+              <ul class="info-list">
+                <li class="info-list__item">
+                  <span class="info-list__label">Programme</span>
+                  <span class="info-list__value">B. Computer Science (Internet Computing) (Hons)</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__label">University</span>
+                  <span class="info-list__value">Universiti Sultan Zainal Abidin (UniSZA)</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__label">Year / Status</span>
+                  <span class="info-list__value">Third-year student (Semester 5, Session 2025/2026)</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__label">Academic Result</span>
+                  <span class="info-list__value">CGPA 3.58 &middot; Dean's List Award (2 semesters)</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__label">Matric No.</span>
+                  <span class="info-list__value">082103</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__label">Course</span>
+                  <span class="info-list__value">CSA30203 &ndash; Special Topics in Computer Network Security</span>
+                </li>
+              </ul>
+            </div>
+
+                        <div class="card">
+              <div class="card__icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3v4M12 17v4M4.2 7l3.5 2M16.3 15l3.5 2M3 12h4M17 12h4M4.2 17l3.5-2M16.3 9l3.5-2" stroke="#6F8F63" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3" stroke="#D98295" stroke-width="1.8"/></svg></div>
+              <h3 class="card__title">Areas of Interest</h3>
+              <div class="interest-tags">
+                <span class="interest-tag">🌐 Internet of Things (IoT)</span>
+                <span class="interest-tag">🛡️ Network Security</span>
+                <span class="interest-tag">💻 Web Development</span>
+                <span class="interest-tag">🧩 Distributed Systems</span>
+                <span class="interest-tag">⚙️ Back-End Development</span>
+                <span class="interest-tag">🔌 Embedded Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+                <div class="skills-snapshot">
+          <div class="card">
+            <div class="card__icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 9 5 12l3 3M16 9l3 3-3 3M13 8l-2 8" stroke="#6F8F63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 class="card__title">Technical Skills</h3>
+            <div class="chip-cloud">
+              <span class="chip">Java</span>
+              <span class="chip">PHP</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">Bootstrap</span>
+              <span class="chip">Laravel</span>
+              <span class="chip">CodeIgniter 4</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">XAMPP</span>
+              <span class="chip">NodeMCU / ESP32</span>
+              <span class="chip">OLED Displays</span>
+              <span class="chip">Buttons / LEDs / Buzzer</span>
+              <span class="chip">Arduino (Embedded IoT)</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.4-7-10.2A4.8 4.8 0 0 1 12 8a4.8 4.8 0 0 1 7 2.8C19 16.6 12 21 12 21Z" stroke="#D98295" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <h3 class="card__title">Personal &amp; Leadership Skills</h3>
+            <div class="chip-cloud">
+              <span class="chip chip--soft">Problem-Solving</span>
+              <span class="chip chip--soft">Teamwork</span>
+              <span class="chip chip--soft">Leadership</span>
+              <span class="chip chip--soft">Adaptability</span>
+              <span class="chip chip--soft">Programme Management</span>
+              <span class="chip chip--soft">Communication</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:24px;">
+          <div class="card__icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 7V4h8v3M4 9h16v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V9Z" stroke="#6F8F63" stroke-width="1.8" stroke-linecap="round"/><path d="M9 13h6" stroke="#D98295" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3 class="card__title">Academic Projects, Leadership &amp; Volunteering</h3>
+          <div class="skills-snapshot" style="margin-top:0; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px;">
+            <div>
+              <p class="mini-label">Academic Projects</p>
+              <ul class="check-list">
+                <li><strong>FunEdu</strong> &mdash; IoT-based educational learning kit using NodeMCU, OLED displays, buttons, LEDs, and a buzzer.</li>
+                <li><strong>Mental Health Website</strong> &mdash; web development academic project.</li>
+                <li><strong>Period-Tracking Application</strong> &mdash; mobile/web academic project.</li>
+                <li><strong>Smart Kindergarten Attendance &amp; Child Safety System</strong> &mdash; ongoing FYP (ESP32-CAM, Laravel, Telegram Bot API) with IoT security focus.</li>
+                <li><strong>CaseSim (Laravel 12)</strong> &mdash; case simulation web platform (Laravel 12).</li>
+              </ul>
+            </div>
+            <div>
+              <p class="mini-label">Leadership, Programme &amp; Volunteering</p>
+              <ul class="check-list">
+                <li><strong>PMFIK</strong> &mdash; Head of Welfare, Spirituality and Safety Executive Committee (Ketua Exco 3K: Kebajikan, Kerohanian dan Keselamatan).</li>
+                <li><strong>Assistant Programme Director</strong> for the International Final Year Project Conference.</li>
+                <li><strong>Programme Director</strong> for the Jejak Kasih community programme.</li>
+                <li><strong>Protocol Committee Member</strong> for Kembara Digital Perhentian.</li>
+                <li><strong>Volunteer Teacher</strong> for primary school students, introducing them to Tinkercad and basic technology concepts.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =========================================================
+         b) CAREER EXPLORATION (3 PATHWAYS) - INTERACTIVE TABS
+         ========================================================= -->
+    <section class="section" id="careers">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span>Section B<span class="eyebrow__line"></span></p>
+          <h2 class="section__title">Career <span class="highlight">Exploration</span></h2>
+          <p class="section__lead">Three security-related pathways I explored &mdash; and the one that feels most like <em>me</em>. Click a pathway to discover more.</p>
+        </div>
+
+        <div class="career-tabs" id="career-tabs">
+          <div class="tab-list" role="tablist" aria-label="Career pathways">
+            <button class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="career-panel-1" id="career-tab-1" data-tab="1">
+              <span class="tab-btn__icon">🔐</span>
+              <span class="tab-btn__label">IoT Security Engineer</span>
+              <span class="tab-btn__badge">My Choice</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="career-panel-2" id="career-tab-2" data-tab="2" tabindex="-1">
+              <span class="tab-btn__icon">🌐</span>
+              <span class="tab-btn__label">Web App Security (AppSec)</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="career-panel-3" id="career-tab-3" data-tab="3" tabindex="-1">
+              <span class="tab-btn__icon">💻</span>
+              <span class="tab-btn__label">Secure Software Developer</span>
+            </button>
+          </div>
+
+          <div class="tab-panels">
+            <!-- Panel 1: IoT Security Engineer -->
+            <div class="tab-panel is-active" role="tabpanel" id="career-panel-1" aria-labelledby="career-tab-1" data-panel="1">
+              <div class="career-card">
+                <div class="career-card__header">
+                  <div class="career-card__icon-wrap">🔐</div>
+                  <div>
+                    <p class="career-card__eyebrow">Pathway 1 &middot; <span class="pill pill--rose">Selected Path</span></p>
+                    <h3 class="career-card__title">IoT Security Engineer</h3>
+                    <p class="career-card__subtitle">Securing smart devices, networks, and the data that flows between them &mdash; from sensor to cloud.</p>
+                  </div>
+                </div>
+                <div class="career-card__grid">
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">📋</span>Key Responsibilities</h4>
+                    <ul class="check-list">
+                      <li>Assess and harden IoT devices (firmware, secure boot, OTA updates) against tampering and exploitation.</li>
+                      <li>Design secure device-to-cloud communication (TLS/DTLS, MQTT over TLS, certificate management).</li>
+                      <li>Perform threat modelling, vulnerability assessments, and penetration testing on IoT/OT environments.</li>
+                      <li>Monitor device behaviour, respond to incidents, and enforce network segmentation / Zero Trust policies.</li>
+                      <li>Ensure data privacy and regulatory compliance (e.g., PDPA, ISO 27001) for sensitive IoT data.</li>
+                    </ul>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">🧠</span>Skills Needed</h4>
+                    <div class="skill-columns">
+                      <div>
+                        <p class="mini-label">Technical</p>
+                        <ul class="dot-list">
+                          <li>Embedded C/C++, Python</li>
+                          <li>Network protocols (MQTT, CoAP, HTTP/S)</li>
+                          <li>TLS/PKI, encryption &amp; key management</li>
+                          <li>Linux, Wireshark, firmware analysis</li>
+                          <li>Cloud IoT (AWS IoT / Azure IoT)</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <p class="mini-label">Personal</p>
+                        <ul class="dot-list">
+                          <li>Analytical &amp; curious mindset</li>
+                          <li>Risk-aware thinking</li>
+                          <li>Clear communication</li>
+                          <li>Continuous learning</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">📜</span>Relevant Certifications</h4>
+                    <div class="cert-tags">
+                      <span class="cert-tag">CompTIA Security+</span>
+                      <span class="cert-tag">CompTIA IoT+</span>
+                      <span class="cert-tag">Cisco CyberOps Associate</span>
+                      <span class="cert-tag">(ISC)² CISSP</span>
+                      <span class="cert-tag">GIAC GICSP (OT/ICS)</span>
+                    </div>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">🏭</span>Industries &amp; Demand</h4>
+                    <p class="career-block__text">Smart buildings &amp; facilities, telecommunications, smart manufacturing (Industry 4.0), healthcare IoT, smart cities, and critical infrastructure. Demand is rising across <strong>Malaysia and Singapore</strong> (including Johor, Selangor, Kuala Lumpur, and Johor Bahru) as organisations connect more OT/IoT assets to the cloud.</p>
+                  </div>
+                  <div class="career-block career-block--wide">
+                    <h4 class="career-block__title"><span class="career-block__icon">🚀</span>Typical Career Progression</h4>
+                    <div class="progression">
+                      <span class="progression__step">IoT/Network Security Intern</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Junior IoT Security Engineer</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">IoT Security Engineer</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Senior / OT Security Lead</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">IoT Security Architect</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Web AppSec -->
+            <div class="tab-panel" role="tabpanel" id="career-panel-2" aria-labelledby="career-tab-2" data-panel="2" hidden>
+              <div class="career-card">
+                <div class="career-card__header">
+                  <div class="career-card__icon-wrap career-card__icon-wrap--lilac">🌐</div>
+                  <div>
+                    <p class="career-card__eyebrow">Pathway 2</p>
+                    <h3 class="career-card__title">Web Application Security Specialist (AppSec)</h3>
+                    <p class="career-card__subtitle">Protecting web apps and APIs from vulnerabilities that expose users and businesses to risk.</p>
+                  </div>
+                </div>
+                <div class="career-card__grid">
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">📋</span>Key Responsibilities</h4>
+                    <ul class="check-list">
+                      <li>Identify and remediate web vulnerabilities (OWASP Top 10: injection, XSS, broken access control, etc.).</li>
+                      <li>Conduct secure code reviews and collaborate with developers on secure SDLC practices.</li>
+                      <li>Test and harden APIs (authentication, rate limiting, input validation, token security).</li>
+                      <li>Run web penetration tests and manage vulnerability disclosure &amp; remediation.</li>
+                      <li>Implement WAF rules, security headers, and secure session management.</li>
+                    </ul>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">🧠</span>Skills Needed</h4>
+                    <div class="skill-columns">
+                      <div>
+                        <p class="mini-label">Technical</p>
+                        <ul class="dot-list">
+                          <li>OWASP Top 10 &amp; secure coding</li>
+                          <li>Burp Suite, ZAP, SAST/DAST tools</li>
+                          <li>PHP/JS/Java &amp; web frameworks</li>
+                          <li>HTTP, APIs, OAuth2/JWT</li>
+                          <li>Linux &amp; scripting (Python/Bash)</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <p class="mini-label">Personal</p>
+                        <ul class="dot-list">
+                          <li>Detail-oriented mindset</li>
+                          <li>Ethical responsibility</li>
+                          <li>Developer empathy</li>
+                          <li>Problem-solving under pressure</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">📜</span>Relevant Certifications</h4>
+                    <div class="cert-tags">
+                      <span class="cert-tag">eWPT / eWPTX</span>
+                      <span class="cert-tag">OSWE</span>
+                      <span class="cert-tag">CEH</span>
+                      <span class="cert-tag">CompTIA Security+</span>
+                      <span class="cert-tag">PortSwigger (BSCP)</span>
+                    </div>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">🏭</span>Industries &amp; Demand</h4>
+                    <p class="career-block__text">Fintech, banking, e-commerce, government digital services, SaaS companies, and software houses. High demand wherever customer-facing web platforms and APIs handle sensitive data and transactions.</p>
+                  </div>
+                  <div class="career-block career-block--wide">
+                    <h4 class="career-block__title"><span class="career-block__icon">🚀</span>Typical Career Progression</h4>
+                    <div class="progression">
+                      <span class="progression__step">AppSec / SOC Intern</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Junior AppSec Engineer</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Web App Security Specialist</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Senior AppSec / Pentester</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">AppSec Lead / Security Architect</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Secure Software Developer -->
+            <div class="tab-panel" role="tabpanel" id="career-panel-3" aria-labelledby="career-tab-3" data-panel="3" hidden>
+              <div class="career-card">
+                <div class="career-card__header">
+                  <div class="career-card__icon-wrap career-card__icon-wrap--peach">💻</div>
+                  <div>
+                    <p class="career-card__eyebrow">Pathway 3</p>
+                    <h3 class="career-card__title">Secure Software Developer</h3>
+                    <p class="career-card__subtitle">Building applications that are safe from the start &mdash; where good code and security go hand in hand.</p>
+                  </div>
+                </div>
+                <div class="career-card__grid">
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">📋</span>Key Responsibilities</h4>
+                    <ul class="check-list">
+                      <li>Write secure, maintainable code and apply secure coding practices throughout the SDLC.</li>
+                      <li>Implement strong authentication, authorisation, password hashing, and session management.</li>
+                      <li>Protect APIs and web services (input validation, token security, rate limiting, least privilege).</li>
+                      <li>Fix vulnerabilities aligned with OWASP Top 10 (e.g., injection, XSS, broken access control).</li>
+                      <li>Perform code reviews, use dependency scanning, and collaborate with security teams on remediation.</li>
+                    </ul>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">🧠</span>Skills Needed</h4>
+                    <div class="skill-columns">
+                      <div>
+                        <p class="mini-label">Technical</p>
+                        <ul class="dot-list">
+                          <li>Secure coding (PHP/Java/JS)</li>
+                          <li>OWASP Top 10 &amp; API security</li>
+                          <li>Auth, hashing (bcrypt/Argon2), JWT/OAuth basics</li>
+                          <li>Git, code review, dependency scanning</li>
+                          <li>Secure database queries (prepared statements)</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <p class="mini-label">Personal</p>
+                        <ul class="dot-list">
+                          <li>Security-first mindset</li>
+                          <li>Attention to detail</li>
+                          <li>Team collaboration</li>
+                          <li>Willingness to learn continuously</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">📜</span>Relevant Certifications</h4>
+                    <div class="cert-tags">
+                      <span class="cert-tag">CSSLP (ISC)²</span>
+                      <span class="cert-tag">CompTIA Security+</span>
+                      <span class="cert-tag">GWEB (GIAC)</span>
+                      <span class="cert-tag">Microsoft SC-200 (Security)</span>
+                      <span class="cert-tag">AWS Certified Developer (Security focus)</span>
+                    </div>
+                  </div>
+                  <div class="career-block">
+                    <h4 class="career-block__title"><span class="career-block__icon">🏭</span>Industries &amp; Demand</h4>
+                    <p class="career-block__text">Tech companies, fintech, e-commerce, enterprise software, government digital services, and startups &mdash; any organisation that builds software and needs developers who can prevent vulnerabilities before release.</p>
+                  </div>
+                  <div class="career-block career-block--wide">
+                    <h4 class="career-block__title"><span class="career-block__icon">🚀</span>Typical Career Progression</h4>
+                    <div class="progression">
+                      <span class="progression__step">Software / Security Intern</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Junior Secure Developer</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Secure Software Developer</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Senior Secure Engineer / AppSec Engineer</span>
+                      <span class="progression__arrow">→</span>
+                      <span class="progression__step">Security Architect / Lead</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =========================================================
+         c) MY SELECTED CAREER & RELEVANCE TO NETWORK SECURITY
+         ========================================================= -->
+    <section class="section section--soft" id="iot-security">
+      <div class="container">
+        <div class="section__header">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Section C</p>
+          <h2 class="section__title">My Selected Career: <span class="highlight">IoT Security Engineer</span></h2>
+          <p class="section__lead">Why this path fits me &mdash; and where network security lives inside the smart systems I want to build.</p>
+        </div>
+
+        <div class="choice-grid">
+          <div class="card choice-card">
+            <div class="card__icon-badge">💗</div>
+            <h3 class="card__title">Why I chose IoT Security Engineering</h3>
+            <p>
+              I chose <strong>IoT Security Engineer</strong> because it sits exactly at the intersection of everything I enjoy:
+              hands-on hardware, web &amp; backend development, and the challenge of defending real systems from real threats.
+              Unlike purely software roles, IoT security lets me work with devices that sense and act in the physical world &mdash;
+              which makes the impact (and the responsibility) feel very real.
+            </p>
+            <p>
+              This pathway aligns naturally with my <strong>Internet Computing</strong> background at UniSZA and with the
+              projects I've already built: from building <strong>FunEdu</strong> (an IoT-based educational learning kit with NodeMCU, OLED displays, buttons, LEDs, and a buzzer), to
+              building <strong>Laravel 12</strong> web applications (like CaseSim), to designing user-centered web experiences like <strong>MindStart</strong> and <strong>Aura</strong>
+              consumes an HTTPS API. I already understand how the pieces connect &mdash; now I want to learn how to protect them.
+            </p>
+            <p>
+              Most importantly, this career is directly relevant to my <strong>Final Year Project</strong>: the
+              <em>Smart Kindergarten Attendance &amp; Child Safety System</em>. My FYP handles sensitive data about children,
+              which means security isn't optional &mdash; it's a duty. Becoming an IoT Security Engineer is how I turn that duty
+              into a skill.
+            </p>
+            <div class="choice-points">
+              <div class="choice-point"><span class="choice-point__icon">🎯</span><span>Matches my IoT + web + network interests</span></div>
+              <div class="choice-point"><span class="choice-point__icon">🔬</span><span>Directly applies to my FYP system</span></div>
+              <div class="choice-point"><span class="choice-point__icon">🌏</span><span>High demand in Malaysia &amp; Singapore</span></div>
+            </div>
+          </div>
+
+          </div>
+
+        <!-- Interactive Architecture Hotspot -->
+        <div class="arch">
+          <div class="arch__intro">
+            <h3 class="arch__title">Where Network Security Applies in My FYP</h3>
+            <p class="arch__lead">
+              Click each node in my FYP architecture to see the <strong>security risk</strong> and the <strong>protection strategy</strong>.
+              This is how I connect my project to real network security practice.
+            </p>
+          </div>
+
+          <div class="arch__layout">
+            <div class="arch__diagram">
+              <div class="arch-flow" aria-label="FYP architecture diagram">
+                <button class="arch-node is-active" data-node="device" aria-pressed="true" aria-controls="arch-detail">
+                  <span class="arch-node__icon">📷</span>
+                  <span class="arch-node__label">ESP32-CAM &amp; NodeMCU</span>
+                  <span class="arch-node__sub">Device &amp; Firmware</span>
+                </button>
+                <div class="arch-connector" aria-hidden="true">
+                  <span class="arch-connector__line"></span>
+                  <span class="arch-connector__dot"></span>
+                  <span class="arch-connector__line"></span>
+                </div>
+                <button class="arch-node" data-node="network" aria-pressed="false" aria-controls="arch-detail">
+                  <span class="arch-node__icon">📡</span>
+                  <span class="arch-node__label">HTTPS / TLS</span>
+                  <span class="arch-node__sub">Network Layer</span>
+                </button>
+                <div class="arch-connector" aria-hidden="true">
+                  <span class="arch-connector__line"></span>
+                  <span class="arch-connector__dot"></span>
+                  <span class="arch-connector__line"></span>
+                </div>
+                <button class="arch-node" data-node="dashboard" aria-pressed="false" aria-controls="arch-detail">
+                  <span class="arch-node__icon">🖥️</span>
+                  <span class="arch-node__label">Laravel Dashboard</span>
+                  <span class="arch-node__sub">Web App &amp; API</span>
+                </button>
+                <div class="arch-connector" aria-hidden="true">
+                  <span class="arch-connector__line"></span>
+                  <span class="arch-connector__dot"></span>
+                  <span class="arch-connector__line"></span>
+                </div>
+                <button class="arch-node" data-node="telegram" aria-pressed="false" aria-controls="arch-detail">
+                  <span class="arch-node__icon">🤖</span>
+                  <span class="arch-node__label">Telegram Bot API</span>
+                  <span class="arch-node__sub">Cloud Integration</span>
+                </button>
+                <div class="arch-connector" aria-hidden="true">
+                  <span class="arch-connector__line"></span>
+                  <span class="arch-connector__dot"></span>
+                  <span class="arch-connector__line"></span>
+                </div>
+                <button class="arch-node" data-node="privacy" aria-pressed="false" aria-controls="arch-detail">
+                  <span class="arch-node__icon">🧒🔒</span>
+                  <span class="arch-node__label">Data Privacy &amp; Protection</span>
+                  <span class="arch-node__sub">Facial Data &amp; Attendance Records</span>
+                </button>
+              </div>
+              <p class="arch__hint"><span class="arch__hint-icon">👆</span> Tip: click a node to reveal its risks &amp; protections.</p>
+            </div>
+
+            <div class="arch__detail card" id="arch-detail" aria-live="polite">
+              <div class="arch-detail__head">
+                <span class="arch-detail__icon" id="arch-icon">📷</span>
+                <div>
+                  <p class="arch-detail__eyebrow">Security focus</p>
+                  <h4 class="arch-detail__title" id="arch-title">ESP32-CAM &amp; NodeMCU (Device &amp; Firmware Security)</h4>
+                </div>
+              </div>
+              <div class="arch-detail__body">
+                <div class="arch-detail__block arch-detail__block--risk">
+                  <p class="arch-detail__label"><span class="label-dot label-dot--risk"></span>Vulnerabilities &amp; Risks</p>
+                  <p id="arch-risk">Physical tampering, hardcoded Wi-Fi credentials in firmware, unpatched firmware bugs, unauthorized firmware uploads, and exposed debug ports. A compromised camera node could leak images or be used as an entry point into the network.</p>
+                </div>
+                <div class="arch-detail__block arch-detail__block--protect">
+                  <p class="arch-detail__label"><span class="label-dot label-dot--safe"></span>Protection Strategy</p>
+                  <p id="arch-protect">Disable unused ports, avoid hardcoding secrets, use secure boot/firmware verification where possible, apply signed OTA updates, enforce strong device credentials, and isolate IoT devices on a separate network segment.</p>
+                </div>
+                <div class="arch-detail__tags" id="arch-tags">
+                  <span class="mini-tag">Secure Boot</span>
+                  <span class="mini-tag">OTA Updates</span>
+                  <span class="mini-tag">Hardening</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =========================================================
+         d) FUTURE PROSPECTS & EMERGING DEVELOPMENTS
+         ========================================================= -->
+    <section class="section" id="future">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span>Section D<span class="eyebrow__line"></span></p>
+          <h2 class="section__title">Future Prospects &amp; <span class="highlight">Emerging Developments</span></h2>
+          <p class="section__lead">How the IoT security landscape is evolving &mdash; and how I plan to grow with it.</p>
+        </div>
+
+        <div class="future-grid">
+          <!-- Card 1 -->
+          <article class="future-card card">
+            <div class="future-card__top">
+              <div class="future-card__icon">📡</div>
+              <span class="future-card__number">01</span>
+            </div>
+            <h3 class="future-card__title">Rapid IoT Expansion &amp; Edge Computing</h3>
+            <p class="future-card__summary">Billions of new devices (cameras, sensors, wearables, smart kiosks) are being connected, and more decisions are made at the "edge" &mdash; closer to the device &mdash; to reduce latency.</p>
+            <div class="future-card__detail">
+              <div class="future-card__row">
+                <p class="future-card__label">How it changes the career</p>
+                <p>Every new device is a new entry point. IoT Security Engineers must secure not just the cloud, but thousands of distributed edge nodes with limited computing power, making traditional perimeter security insufficient.</p>
+              </div>
+              <div class="future-card__row">
+                <p class="future-card__label">New skills to build</p>
+                <ul class="dot-list">
+                  <li>Edge device hardening &amp; secure configuration</li>
+                  <li>Lightweight cryptography for constrained devices</li>
+                  <li>Zero Trust principles applied at the device edge</li>
+                  <li>Network segmentation &amp; asset inventory</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="future-card card">
+            <div class="future-card__top">
+              <div class="future-card__icon">🤖</div>
+              <span class="future-card__number">02</span>
+            </div>
+            <h3 class="future-card__title">AI-Driven Threats &amp; Cybersecurity Automation</h3>
+            <p class="future-card__summary">Attackers use AI to launch smarter botnets and phishing, while defenders use AI/ML to detect anomalies in device behaviour and network traffic faster than humans can.</p>
+            <div class="future-card__detail">
+              <div class="future-card__row">
+                <p class="future-card__label">How it changes the career</p>
+                <p>Security shifts from reactive to proactive. Engineers must understand both how AI-powered attacks (like Mirai-style IoT botnets) work and how to use automated monitoring to spot unusual device behaviour in real time.</p>
+              </div>
+              <div class="future-card__row">
+                <p class="future-card__label">New skills to build</p>
+                <ul class="dot-list">
+                  <li>Basic ML concepts for anomaly detection</li>
+                  <li>Security automation &amp; scripting (Python)</li>
+                  <li>Threat intelligence &amp; botnet behaviour analysis</li>
+                  <li>SIEM/log monitoring fundamentals</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="future-card card">
+            <div class="future-card__top">
+              <div class="future-card__icon">⚖️</div>
+              <span class="future-card__number">03</span>
+            </div>
+            <h3 class="future-card__title">Zero Trust &amp; Privacy Regulations (PDPA / ISO 27001 / NIST 800-82)</h3>
+            <p class="future-card__summary">"Never trust, always verify" becomes the norm. Stricter data protection laws and standards demand that systems handling personal data &mdash; especially children's data &mdash; prove they are secure.</p>
+            <div class="future-card__detail">
+              <div class="future-card__row">
+                <p class="future-card__label">How it changes the career</p>
+                <p>IoT Security Engineers must design with compliance in mind from day one. For systems like my FYP (children's facial data &amp; attendance), privacy-by-design and documented security controls become core job requirements, not afterthoughts.</p>
+              </div>
+              <div class="future-card__row">
+                <p class="future-card__label">New skills to build</p>
+                <ul class="dot-list">
+                  <li>Zero Trust Architecture (identity, least privilege, micro-segmentation)</li>
+                  <li>PDPA Malaysia &amp; data privacy-by-design practices</li>
+                  <li>Familiarity with ISO 27001 &amp; NIST 800-82 (OT/ICS) controls</li>
+                  <li>Risk assessment &amp; security documentation</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- =========================================================
+         e) TRANSFERABLE SKILLS & COMPETENCY GAPS
+         ========================================================= -->
+    <section class="section section--soft" id="skills">
+      <div class="container">
+        <div class="section__header">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Section E</p>
+          <h2 class="section__title">My Transferable Skills &amp; <span class="highlight">Competency Gaps</span></h2>
+          <p class="section__lead">An honest look at what I bring to the table, what I'm still building, and how I plan to close the gaps.</p>
+        </div>
+
+        <!-- Animated skill bars -->
+        <div class="skill-bars card">
+          <div class="skill-bars__head">
+            <div>
+              <h3 class="card__title">Current Capability Snapshot</h3>
+              <p class="skill-bars__sub">A quick visual of where I stand today (self-assessed). Bars animate when you scroll here.</p>
+            </div>
+            <span class="skill-bars__badge">🌱 growing every day</span>
+          </div>
+          <div class="bars">
+            <div class="bar" data-level="72">
+              <div class="bar__row">
+                <span class="bar__label"><span class="bar__icon">🔌</span>Embedded Systems &amp; Hardware (Arduino/ESP32)</span>
+                <span class="bar__value">72%</span>
+              </div>
+              <div class="bar__track" role="progressbar" aria-label="Embedded Systems and Hardware" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                <div class="bar__fill"></div>
+              </div>
+            </div>
+            <div class="bar" data-level="78">
+              <div class="bar__row">
+                <span class="bar__label"><span class="bar__icon">💻</span>Web &amp; Backend Development (Laravel/Java/JS)</span>
+                <span class="bar__value">78%</span>
+              </div>
+              <div class="bar__track" role="progressbar" aria-label="Web and Backend Development" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                <div class="bar__fill"></div>
+              </div>
+            </div>
+            <div class="bar" data-level="55">
+              <div class="bar__row">
+                <span class="bar__label"><span class="bar__icon">🛡️</span>Network &amp; API Security</span>
+                <span class="bar__value">55%</span>
+              </div>
+              <div class="bar__track" role="progressbar" aria-label="Network and API Security" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                <div class="bar__fill"></div>
+              </div>
+            </div>
+            <div class="bar" data-level="85">
+              <div class="bar__row">
+                <span class="bar__label"><span class="bar__icon">🧩</span>Problem Solving &amp; Leadership</span>
+                <span class="bar__value">85%</span>
+              </div>
+              <div class="bar__track" role="progressbar" aria-label="Problem Solving and Leadership" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="bar__fill"></div>
+              </div>
+            </div>
+            <div class="bar" data-level="30">
+              <div class="bar__row">
+                <span class="bar__label"><span class="bar__icon">📜</span>Formal Security Certifications</span>
+                <span class="bar__value">30%</span>
+              </div>
+              <div class="bar__track" role="progressbar" aria-label="Formal Security Certifications" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100">
+                <div class="bar__fill"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filterable competency table -->
+        <div class="comp-table-wrap card">
+          <div class="comp-table__head">
+            <div>
+              <h3 class="card__title">Competency Gap Analysis</h3>
+              <p class="skill-bars__sub">Filter by skill type to focus on what matters to you.</p>
+            </div>
+            <div class="filter-group" role="group" aria-label="Filter competencies">
+              <button class="filter-btn is-active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="technical">Technical</button>
+              <button class="filter-btn" data-filter="security">Security</button>
+              <button class="filter-btn" data-filter="soft">Soft Skills</button>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="comp-table" id="comp-table">
+              <thead>
+                <tr>
+                  <th>Career Requirement</th>
+                  <th>My Current Capability</th>
+                  <th>Evidence</th>
+                  <th>Gap</th>
+                  <th>Improvement Needed</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-category="technical">
+                  <td data-label="Career Requirement">
+                    <span class="req-name">Embedded Systems &amp; Hardware</span>
+                    <span class="req-tag">Arduino / ESP32 / NodeMCU</span>
+                  </td>
+                  <td data-label="My Current Capability"><span class="level-badge level-badge--mid">Intermediate</span></td>
+                  <td data-label="Evidence">FunEdu IoT-based educational learning kit (NodeMCU, OLED displays, buttons, LEDs, buzzer) &amp; FYP Smart Kindergarten proposal (ESP32-CAM)</td>
+                  <td data-label="Gap"><span class="gap-badge gap-badge--mid">Minor-to-Moderate</span></td>
+                  <td data-label="Improvement Needed">Implement device-level security (secure config, no hardcoded secrets). FunEdu focused on functionality &mdash; I need to build secure-by-default habits.</td>
+                </tr>
+                <tr data-category="technical">
+                  <td data-label="Career Requirement">
+                    <span class="req-name">Web &amp; Backend Development</span>
+                    <span class="req-tag">Laravel / Java / APIs</span>
+                  </td>
+                  <td data-label="My Current Capability"><span class="level-badge level-badge--strong">Intermediate-Strong</span></td>
+                  <td data-label="Evidence">CaseSim (Laravel 12), MindStart (Mental Health Website), and Aura (Period &amp; Wellness Tracking App)</td>
+                  <td data-label="Gap"><span class="gap-badge gap-badge--low">Minor</span></td>
+                  <td data-label="Improvement Needed">Deepen secure coding aligned with OWASP Top 10 &amp; OWASP IoT/API Top 10 (input validation, auth hardening, secure session handling) across Laravel/CodeIgniter/PHP projects.</td>
+                </tr>
+                <tr data-category="security">
+                  <td data-label="Career Requirement">
+                    <span class="req-name">Network &amp; API Security</span>
+                    <span class="req-tag">TLS / MQTT / Monitoring</span>
+                  </td>
+                  <td data-label="My Current Capability"><span class="level-badge level-badge--mid">Basic-Intermediate</span></td>
+                  <td data-label="Evidence">Computer Networks coursework, CSA30203 topics, and KKM website defacement WAF analysis (Astro Awani case)</td>
+                  <td data-label="Gap"><span class="gap-badge gap-badge--mod">Moderate</span></td>
+                  <td data-label="Improvement Needed">Hands-on practice with MQTT over TLS, Wireshark packet capture, secure API token management, and network segmentation for IoT.</td>
+                </tr>
+                <tr data-category="soft">
+                  <td data-label="Career Requirement">
+                    <span class="req-name">Problem-Solving, Leadership &amp; Adaptability</span>
+                    <span class="req-tag">Team / Programme / Volunteering</span>
+                  </td>
+                  <td data-label="My Current Capability"><span class="level-badge level-badge--strong">Strong</span></td>
+                  <td data-label="Evidence">PMFIK Head of Welfare, Spirituality &amp; Safety Exco (Ketua Exco 3K); Assistant Programme Director (International Final Year Project Conference); Programme Director (Jejak Kasih); Protocol Committee Member (Kembara Digital Perhentian); Volunteer Teacher (Tinkercad &amp; basic tech for primary students)</td>
+                  <td data-label="Gap"><span class="gap-badge gap-badge--low">None / Minor</span></td>
+                  <td data-label="Improvement Needed">Continue building structured risk thinking and incident coordination &mdash; translating leadership and adaptability into security teamwork.</td>
+                </tr>
+                <tr data-category="security">
+                  <td data-label="Career Requirement">
+                    <span class="req-name">Formal Security Certifications</span>
+                    <span class="req-tag">Industry Recognition</span>
+                  </td>
+                  <td data-label="My Current Capability"><span class="level-badge level-badge--low">None yet / Beginner (Academic coursework only)</span></td>
+                  <td data-label="Evidence">CSA30203 coursework and self-directed reading only &mdash; no formal industry certification completed at this stage.</td>
+                  <td data-label="Gap"><span class="gap-badge gap-badge--high">Significant (realistic)</span></td>
+                  <td data-label="Improvement Needed">Start with free introductory courses (Cisco Networking Academy / Google Cybersecurity basics / TryHackMe) to build foundations, then plan an entry-level certification (e.g., CompTIA Security+) when ready.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note" id="table-note" aria-live="polite">Showing <strong id="table-count">5</strong> of 5 competencies.</p>
+        </div>
+      </div>
+    </section>
+    <!-- =========================================================
+         f) PERSONAL CAREER DEVELOPMENT PLAN (INTERACTIVE TIMELINE)
+         ========================================================= -->
+    <section class="section" id="plan">
+      <div class="container">
+        <div class="section__header">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Section F</p>
+          <h2 class="section__title">My Personal <span class="highlight">Career Development Plan</span></h2>
+          <p class="section__lead">A realistic, step-by-step plan to grow from a curious student into a security-aware IoT engineer. Click a milestone to see the details &mdash; and tick it when you're rooting for me!</p>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <!-- Step 1 -->
+          <div class="timeline-item">
+            <button class="timeline-marker" aria-label="Mark step 1 as done" data-step="1">
+              <span class="timeline-marker__inner">1</span>
+            </button>
+            <div class="timeline-card card" data-step-card="1">
+              <div class="timeline-card__head">
+                <div class="timeline-card__meta">
+                  <span class="timeline-tag">Step 1</span>
+                  <span class="timeline-time"><span class="timeline-time__icon">⏱️</span> 1 &ndash; 3 months</span>
+                </div>
+                <button class="timeline-toggle" aria-expanded="true" aria-controls="plan-body-1" data-toggle="1">
+                  <span class="timeline-toggle__text">Hide</span>
+                  <svg class="timeline-toggle__chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <h3 class="timeline-card__title">Build Security Foundations (No Cert Yet &mdash; Start Free)</h3>
+              <div class="timeline-card__body" id="plan-body-1">
+                <div class="plan-grid">
+                  <div class="plan-field">
+                    <p class="plan-field__label">Action</p>
+                    <p>Honestly acknowledge my gap (no formal certification yet) and start with <strong>free introductory cybersecurity/IoT courses</strong> (Cisco Networking Academy, TryHackMe, or Google/Coursera intro modules) to learn the basics.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Expected Evidence</p>
+                    <p>Course screenshots/badges, short notes, and a simple learning log.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Timeline</p>
+                    <p><span class="pill pill--soft">1 &ndash; 3 months</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="timeline-item">
+            <button class="timeline-marker" aria-label="Mark step 2 as done" data-step="2">
+              <span class="timeline-marker__inner">2</span>
+            </button>
+            <div class="timeline-card card" data-step-card="2">
+              <div class="timeline-card__head">
+                <div class="timeline-card__meta">
+                  <span class="timeline-tag">Step 2</span>
+                  <span class="timeline-time"><span class="timeline-time__icon">⏱️</span> 4 &ndash; 6 months</span>
+                </div>
+                <button class="timeline-toggle" aria-expanded="true" aria-controls="plan-body-2" data-toggle="2">
+                  <span class="timeline-toggle__text">Hide</span>
+                  <svg class="timeline-toggle__chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <h3 class="timeline-card__title">Apply Security by Design in My FYP</h3>
+              <div class="timeline-card__body" id="plan-body-2">
+                <div class="plan-grid">
+                  <div class="plan-field">
+                    <p class="plan-field__label">Action</p>
+                    <p>Harden the Smart Kindergarten system by using <strong>HTTPS/TLS</strong>, storing Telegram Bot tokens in <strong><code>.env</code></strong> (no hardcoding), and adding basic authentication/role-based access control in the Laravel dashboard.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Expected Evidence</p>
+                    <p>FYP code snippets/config, security checklist, and report screenshots.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Timeline</p>
+                    <p><span class="pill pill--soft">4 &ndash; 6 months</span> (during FYP)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="timeline-item">
+            <button class="timeline-marker" aria-label="Mark step 3 as done" data-step="3">
+              <span class="timeline-marker__inner">3</span>
+            </button>
+            <div class="timeline-card card" data-step-card="3">
+              <div class="timeline-card__head">
+                <div class="timeline-card__meta">
+                  <span class="timeline-tag">Step 3</span>
+                  <span class="timeline-time"><span class="timeline-time__icon">⏱️</span> 3 months</span>
+                </div>
+                <button class="timeline-toggle" aria-expanded="true" aria-controls="plan-body-3" data-toggle="3">
+                  <span class="timeline-toggle__text">Hide</span>
+                  <svg class="timeline-toggle__chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <h3 class="timeline-card__title">Practice Network &amp; API Security Basics</h3>
+              <div class="timeline-card__body" id="plan-body-3">
+                <div class="plan-grid">
+                  <div class="plan-field">
+                    <p class="plan-field__label">Action</p>
+                    <p>Use Wireshark to observe HTTP vs HTTPS traffic and practise safe API habits (token handling, input validation, basic secure configuration) on my own lab/FYP setup.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Expected Evidence</p>
+                    <p>Packet capture screenshots and a short practice write-up.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Timeline</p>
+                    <p><span class="pill pill--soft">3 months</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="timeline-item">
+            <button class="timeline-marker" aria-label="Mark step 4 as done" data-step="4">
+              <span class="timeline-marker__inner">4</span>
+            </button>
+            <div class="timeline-card card" data-step-card="4">
+              <div class="timeline-card__head">
+                <div class="timeline-card__meta">
+                  <span class="timeline-tag">Step 4</span>
+                  <span class="timeline-time"><span class="timeline-time__icon">⏱️</span> 6 &ndash; 12 months</span>
+                </div>
+                <button class="timeline-toggle" aria-expanded="true" aria-controls="plan-body-4" data-toggle="4">
+                  <span class="timeline-toggle__text">Hide</span>
+                  <svg class="timeline-toggle__chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <h3 class="timeline-card__title">Prepare for an Entry-Level Certification (Later)</h3>
+              <div class="timeline-card__body" id="plan-body-4">
+                <div class="plan-grid">
+                  <div class="plan-field">
+                    <p class="plan-field__label">Action</p>
+                    <p>After building basics through free courses and FYP practice, prepare gradually for an entry-level certification such as <strong>CompTIA Security+</strong> (no rush &mdash; focus on understanding first).</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Expected Evidence</p>
+                    <p>Study plan, practice quiz scores, and progress notes.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Timeline</p>
+                    <p><span class="pill pill--soft">6 &ndash; 12 months</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="timeline-item">
+            <button class="timeline-marker" aria-label="Mark step 5 as done" data-step="5">
+              <span class="timeline-marker__inner">5</span>
+            </button>
+            <div class="timeline-card card" data-step-card="5">
+              <div class="timeline-card__head">
+                <div class="timeline-card__meta">
+                  <span class="timeline-tag">Step 5</span>
+                  <span class="timeline-time"><span class="timeline-time__icon">⏱️</span> Ongoing</span>
+                </div>
+                <button class="timeline-toggle" aria-expanded="true" aria-controls="plan-body-5" data-toggle="5">
+                  <span class="timeline-toggle__text">Hide</span>
+                  <svg class="timeline-toggle__chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <h3 class="timeline-card__title">Document Projects &amp; Portfolio Evidence</h3>
+              <div class="timeline-card__body" id="plan-body-5">
+                <div class="plan-grid">
+                  <div class="plan-field">
+                    <p class="plan-field__label">Action</p>
+                    <p>Keep improving this e-Portfolio and GitHub with CaseSim, FYP progress, and security notes (what I secured, what I still need to learn) to show honest growth.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Expected Evidence</p>
+                    <p>Updated GitHub repos, project screenshots/slides, and this portfolio.</p>
+                  </div>
+                  <div class="plan-field">
+                    <p class="plan-field__label">Timeline</p>
+                    <p><span class="pill pill--soft">Ongoing</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="timeline-note"><span class="timeline-note__icon">💡</span> <strong>Tip:</strong> Click the numbered circle to mark a step as "done" &mdash; a small promise to my future self.</p>
+      </div>
+    </section>
+    <!-- =========================================================
+         g) PERSONAL REFLECTION
+         ========================================================= -->
+    <section class="section section--soft" id="reflection">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span>Section G<span class="eyebrow__line"></span></p>
+          <h2 class="section__title">Personal <span class="highlight">Reflection</span></h2>
+          <p class="section__lead">A little honest thinking out loud &mdash; about what I learned, what changed, and what I'm committing to next.</p>
+        </div>
+
+        <div class="reflection-grid">
+          <article class="reflect-card card">
+            <div class="reflect-card__num">01</div>
+            <div class="reflect-card__icon">🔍</div>
+            <h3 class="reflect-card__title">What I learned about IoT Security Engineering</h3>
+            <p>
+              I used to think "IoT security" mainly meant factory devices in Penang. Through this exploration, I realised the field is much wider &mdash; it spans
+              <strong>OT/IoT infrastructure, smart buildings, telco, and cloud-connected IoT</strong> across places like <strong>Selangor, Kuala Lumpur, Johor Bahru, and Singapore</strong>.
+              The role isn't just about configuring a device; it's about protecting an entire ecosystem of sensors, networks, dashboards, and APIs that real people depend on.
+            </p>
+          </article>
+
+          <article class="reflect-card card">
+            <div class="reflect-card__num">02</div>
+            <div class="reflect-card__icon">💭</div>
+            <h3 class="reflect-card__title">How my understanding of network security changed</h3>
+            <p>
+              Before CSA30203, I thought network security was mostly about "hacking" or catching attackers. Now I see it as <strong>protecting real people and real data</strong>.
+              When I think about my FYP &mdash; a kindergarten system that handles children's facial recognition and attendance records &mdash; security becomes personal.
+              A weak password, an exposed API token, or unencrypted traffic isn't just a technical bug; it's a risk to a child's safety and privacy.
+            </p>
+          </article>
+
+          <article class="reflect-card card">
+            <div class="reflect-card__num">03</div>
+            <div class="reflect-card__icon">🌟</div>
+            <h3 class="reflect-card__title">Which existing skills help me most</h3>
+            <p>
+              My biggest advantage is that I can work across layers: I can wire an <strong>ESP32/NodeMCU</strong>, build a <strong>Laravel</strong> web dashboard,
+              and understand how data moves through a network. This <strong>full-stack + hardware</strong> mix helps me see where things can break.
+              On top of that, my <strong>analytical problem-solving</strong> and leadership experience (PMFIK &amp; program directing) help me stay calm,
+              trace issues logically, and coordinate with others &mdash; which is exactly how security work happens in real teams.
+            </p>
+          </article>
+
+          <article class="reflect-card card">
+            <div class="reflect-card__num">04</div>
+            <div class="reflect-card__icon">🧩</div>
+            <h3 class="reflect-card__title">My most important competency gap</h3>
+            <p>
+              My biggest gap is the jump from <strong>"making it work"</strong> to <strong>"making it secure"</strong>. In my FunEdu project, I focused on functionality
+              and never built in encryption or authentication. I now realise that mindset is risky. I need hands-on practice with <strong>secure-by-design</strong> habits &mdash;
+              threat modelling, TLS configuration, secure token handling, and basic testing &mdash; so that security becomes part of how I build, not something I add at the end.
+            </p>
+          </article>
+
+          <article class="reflect-card card reflect-card--wide">
+            <div class="reflect-card__num">05</div>
+            <div class="reflect-card__icon">🤍</div>
+            <h3 class="reflect-card__title">The first action I am personally committed to taking</h3>
+            <p>
+              My first commitment is to build my FYP the secure way from day one. I will configure <strong>HTTPS/TLS</strong> for data in transit, store sensitive keys
+              (like the Telegram Bot token) in a <strong><code>.env</code></strong> file instead of hardcoding them, and implement <strong>proper authentication and role-based access control</strong>
+              on the Laravel dashboard. I also want to handle children's data responsibly with <strong>PDPA-aware</strong> practices.
+              This is a small but real step &mdash; and it proves to myself that I can be the kind of engineer who builds with care.
+            </p>
+            <div class="commitment-sign">
+              <span class="commitment-sign__line"></span>
+              <span class="commitment-sign__name">— Irdina Masturah, 2026</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- =========================================================
+         h) SUPPORTING EVIDENCE & REFERENCES
+         ========================================================= -->
+    <section class="section" id="evidence">
+      <div class="container">
+        <div class="section__header section__header--evidence">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>Section H</p>
+            <h2 class="section__title">Supporting <span class="highlight">Evidence</span> &amp; References</h2>
+            <p class="section__lead">A small collection of my work, achievements, and the sources behind this portfolio. Click a cover image to preview it, or open the full Drive folder for screenshots, demos, and documents.</p>
+          </div>
+          <a class="btn btn--primary evidence-drive-banner" href="https://drive.google.com/drive/folders/1bNZO2MV5hLNocywDcUJmo2c83c6op9xs?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Open full evidence folder on Google Drive">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M4 4h7M4 4v7M20 20h-7M20 20v-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".7"/></svg>
+            <span>Open Full Evidence Folder (Google Drive) ↗</span>
+          </a>
+        </div>
+
+        <div class="evidence-grid">
+          <!-- Evidence 1: Resume Video -->
+          <article class="evidence-card card" data-lightbox="video" data-title="Resume Video" data-caption="My personal resume video introducing my background, skills, and career direction." data-video="https://www.youtube.com/embed/PFrpJMm45x8">
+            <div class="evidence-card__media evidence-card__media--video">
+              <div class="video-thumb">
+                <div class="video-thumb__bg" aria-hidden="true">
+                  <span class="video-thumb__play">▶</span>
+                </div>
+                <span class="evidence-card__badge">Video</span>
+              </div>
+            </div>
+            <div class="evidence-card__body">
+              <p class="evidence-card__tag">Resume</p>
+              <h3 class="evidence-card__title">Resume Video (YouTube)</h3>
+              <p class="evidence-card__text">A short introduction about me, my skills, and my IoT security career direction.</p>
+              <div class="evidence-card__actions">
+                <button class="link-btn" data-open-lightbox="video" aria-label="Preview resume video">
+                  <span>Preview</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <a class="link-btn link-btn--subtle" href="https://youtu.be/PFrpJMm45x8?si=IKiP8bM6Y04qHPwm" target="_blank" rel="noopener noreferrer">
+                  <span>Open on YouTube ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evidence 2: CaseSim -->
+          <article class="evidence-card card" data-lightbox="image" data-title="CaseSim — Laravel 12 Case Simulation Platform" data-caption="CaseSim is a Laravel 12 web case simulation platform. This evidence includes screenshots and project documentation demonstrating backend development, structured web application design, and practical Laravel skills." data-src="assets/images/casesim-evidence.png">
+            <div class="evidence-card__media">
+              <img src="assets/images/casesim-evidence.png" alt="CaseSim Laravel 12 case simulation platform screenshot" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback" style="display:none;">
+                <span class="media-fallback__icon">🖥️🌿</span>
+                <span class="media-fallback__title">CaseSim</span>
+                <span class="media-fallback__path">assets/images/casesim-evidence.png</span>
+              </div>
+              <span class="evidence-card__badge">Web App</span>
+            </div>
+            <div class="evidence-card__body">
+              <p class="evidence-card__tag">Web Development</p>
+              <h3 class="evidence-card__title">CaseSim &mdash; Laravel 12 Case Simulation Platform</h3>
+              <p class="evidence-card__text">A Laravel 12 case simulation platform showcasing practical backend development, routing, and structured web application design.</p>
+              <div class="evidence-card__actions">
+                <button class="link-btn" data-open-lightbox="image" aria-label="Preview CaseSim project">
+                  <span>Preview</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <a class="link-btn link-btn--subtle" href="https://irdinamasturah.unisza.work/CaseSim/public/login" target="_blank" rel="noopener noreferrer" aria-label="Open CaseSim live demo">
+                  <span>Live Demo ↗</span>
+                </a>
+                <a class="link-btn link-btn--drive" href="https://drive.google.com/drive/folders/1AnGFfrhQUvRLJYWIGfagrUvi4qM1D0HH?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View CaseSim evidence on Google Drive">
+                  <span>View Evidence (Drive) ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evidence 3: MindStart -->
+          <article class="evidence-card card" data-lightbox="image" data-title="MindStart — Mental Health Website" data-caption="Academic web development project focused on mental health support. Highlights transferable skills in web development, user-centered UI, and the importance of protecting sensitive user data (privacy &amp; authentication)." data-src="assets/images/mindstart-evidence.png">
+            <div class="evidence-card__media">
+              <img src="assets/images/mindstart-evidence.png" alt="MindStart mental health website project screenshot" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback" style="display:none;">
+                <span class="media-fallback__icon">🧠💚</span>
+                <span class="media-fallback__title">MindStart</span>
+                <span class="media-fallback__path">assets/images/mindstart-evidence.png</span>
+              </div>
+              <span class="evidence-card__badge">Web App</span>
+            </div>
+            <div class="evidence-card__body">
+              <p class="evidence-card__tag">Academic Web Project</p>
+              <h3 class="evidence-card__title">MindStart &mdash; Mental Health Website</h3>
+              <p class="evidence-card__text">Screenshots &amp; web project demo. A mental health support website highlighting user-centered UI and awareness of privacy/authentication for sensitive data.</p>
+              <div class="evidence-card__actions">
+                <button class="link-btn" data-open-lightbox="image" aria-label="Preview MindStart project">
+                  <span>Preview</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <a class="link-btn link-btn--subtle" href="https://irdinamasturah.unisza.work/mindstart/" target="_blank" rel="noopener noreferrer" aria-label="Open MindStart live demo">
+                  <span>Live Demo ↗</span>
+                </a>
+                <a class="link-btn link-btn--drive" href="https://drive.google.com/drive/folders/1s7WTFEHu0pJM6_4dn9LDraY8IK8rgLjm?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View MindStart evidence on Google Drive">
+                  <span>View Evidence (Drive) ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evidence 4: Aura -->
+          <article class="evidence-card card" data-lightbox="image" data-title="Aura — Period &amp; Wellness Tracking App" data-caption="Academic UI/UX mobile application prototype for wellness and period tracking. Demonstrates thoughtful product design and awareness of privacy considerations when handling personal health data (aligned with PDPA)." data-src="assets/images/aura-evidence.png">
+            <div class="evidence-card__media">
+              <img src="assets/images/aura-evidence.png" alt="Aura period and wellness tracking app prototype screenshot" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback" style="display:none;">
+                <span class="media-fallback__icon">🌸📱</span>
+                <span class="media-fallback__title">Aura</span>
+                <span class="media-fallback__path">assets/images/aura-evidence.png</span>
+              </div>
+              <span class="evidence-card__badge">UI/UX</span>
+            </div>
+            <div class="evidence-card__body">
+              <p class="evidence-card__tag">Mobile / UI/UX Project</p>
+              <h3 class="evidence-card__title">Aura &mdash; Period &amp; Wellness Tracking App</h3>
+              <p class="evidence-card__text">UI/UX prototype screens &amp; documentation for a wellness and period tracking app, designed with privacy awareness for personal health data (aligned with PDPA).</p>
+              <div class="evidence-card__actions">
+                <button class="link-btn" data-open-lightbox="image" aria-label="Preview Aura project">
+                  <span>Preview</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <a class="link-btn link-btn--drive" href="https://drive.google.com/drive/folders/1L__yr00QU6qmAHw9PGYRhlf7FT7Kivsh?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View Aura evidence on Google Drive">
+                  <span>View Evidence (Drive) ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evidence 5: FYP -->
+          <article class="evidence-card card" data-lightbox="image" data-title="FYP Smart Kindergarten Attendance &amp; Child Safety System" data-caption="Smart Kindergarten Attendance &amp; Child Safety System — proposed architecture showing ESP32-CAM, network, Laravel dashboard and Telegram Bot integration. Slides, architecture diagram &amp; proposal docs available in Drive." data-src="assets/images/fyp-architecture.png">
+            <div class="evidence-card__media">
+              <img src="assets/images/fyp-architecture.png" alt="FYP Smart Kindergarten system architecture diagram" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback" style="display:none;">
+                <span class="media-fallback__icon">🛡️🏫</span>
+                <span class="media-fallback__title">FYP Architecture</span>
+                <span class="media-fallback__path">assets/images/fyp-architecture.png</span>
+              </div>
+              <span class="evidence-card__badge">FYP</span>
+            </div>
+            <div class="evidence-card__body">
+              <p class="evidence-card__tag">Final Year Project</p>
+              <h3 class="evidence-card__title">FYP Smart Kindergarten Attendance &amp; Child Safety System</h3>
+              <p class="evidence-card__text">Slides, architecture diagram &amp; proposal docs for my IoT safety-focused FYP (ESP32-CAM, Laravel &amp; Telegram Bot API).</p>
+              <div class="evidence-card__actions">
+                <button class="link-btn" data-open-lightbox="image" aria-label="Preview FYP architecture">
+                  <span>Preview</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <a class="link-btn link-btn--drive" href="https://drive.google.com/drive/folders/1POA0WUghPuOC9IV8cZ-NE0X_2-ooK-tg?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View FYP evidence on Google Drive">
+                  <span>View Evidence (Drive) ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evidence 6: FunEdu -->
+          <article class="evidence-card card" data-lightbox="image" data-title="FunEdu — IoT Educational Learning Kit" data-caption="FunEdu IoT-based educational learning kit using NodeMCU, OLED displays, buttons, LEDs, and a buzzer. NodeMCU/OLED code, circuit diagram &amp; project files available in Drive." data-src="assets/images/funedu-evidence.png">
+            <div class="evidence-card__media">
+              <img src="assets/images/funedu-evidence.png" alt="FunEdu IoT educational learning kit prototype" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback" style="display:none;">
+                <span class="media-fallback__icon">🤖🎮</span>
+                <span class="media-fallback__title">FunEdu Prototype</span>
+                <span class="media-fallback__path">assets/images/funedu-evidence.png</span>
+              </div>
+              <span class="evidence-card__badge">Hardware</span>
+            </div>
+            <div class="evidence-card__body">
+              <p class="evidence-card__tag">Embedded Project</p>
+              <h3 class="evidence-card__title">FunEdu &mdash; IoT Educational Learning Kit</h3>
+              <p class="evidence-card__text">NodeMCU/OLED code, circuit diagram &amp; project files for the FunEdu IoT learning kit (NodeMCU, OLED displays, buttons, LEDs, buzzer).</p>
+              <div class="evidence-card__actions">
+                <button class="link-btn" data-open-lightbox="image" aria-label="Preview FunEdu evidence">
+                  <span>Preview</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <a class="link-btn link-btn--drive" href="https://drive.google.com/drive/folders/1Bh31vct7x2Z-D2padX9RJGv_9Mz00ldC?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View FunEdu evidence on Google Drive">
+                  <span>View Evidence (Drive) ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evidence 7: Job Ads -->
+          <article class="evidence-card card" data-lightbox="image" data-title="Real Job Advertisements" data-caption="Real OT/IoT Security job advertisements showing market demand for IoT/OT security roles. Screenshots and source links are available in the evidence folder." data-src="assets/images/job-ads.png">
+            <div class="evidence-card__media">
+              <img src="assets/images/job-ads.png" alt="Screenshots of OT IoT security job advertisements" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback" style="display:none;">
+                <span class="media-fallback__icon">📰💼</span>
+                <span class="media-fallback__title">Job Advertisements</span>
+                <span class="media-fallback__path">assets/images/job-ads.png</span>
+              </div>
+              <span class="evidence-card__badge">Market</span>
+            </div>
+            <div class="evidence-card__body">
+              <p class="evidence-card__tag">Career Research</p>
+              <h3 class="evidence-card__title">Real Job Advertisements</h3>
+              <p class="evidence-card__text">Screenshots of real OT/IoT Security job postings used for career research and market-demand evidence.</p>
+              <div class="evidence-card__actions">
+                <button class="link-btn" data-open-lightbox="image" aria-label="Preview job advertisements">
+                  <span>Preview</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <a class="link-btn link-btn--drive" href="https://drive.google.com/drive/folders/18C8a7MM9p9Av7qcEJF-Rdc6Jz7KyTSF4?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View job advertisement evidence on Google Drive">
+                  <span>View Evidence (Drive) ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evidence 8: Academic & Leadership -->
+          <article class="evidence-card card" data-lightbox="image" data-title="Academic &amp; Leadership Achievements" data-caption="Dean's List (Sem 2 &amp; Sem 4) and PMFIK Exco 3K leadership/programme records. Evidence of academic excellence, leadership, and active contribution." data-src="assets/images/dean-list.png">
+            <div class="evidence-card__media">
+              <img src="assets/images/dean-list.png" alt="Dean's List and Ketua Exco 3K PMFIK achievement evidence" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-fallback" style="display:none;">
+                <span class="media-fallback__icon">🏅🌿</span>
+                <span class="media-fallback__title">Achievements</span>
+                <span class="media-fallback__path">assets/images/dean-list.png</span>
+              </div>
+              <span class="evidence-card__badge">Achievements</span>
+            </div>
+            <div class="evidence-card__body">
+              <p class="evidence-card__tag">Academic &amp; Leadership</p>
+              <h3 class="evidence-card__title">Academic &amp; Leadership Achievements</h3>
+              <p class="evidence-card__text">Dean's List (Sem 2 &amp; Sem 4) &amp; PMFIK Exco 3K records &mdash; evidence of academic excellence and leadership involvement.</p>
+              <div class="evidence-card__actions">
+                <button class="link-btn" data-open-lightbox="image" aria-label="Preview achievements">
+                  <span>Preview</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <a class="link-btn link-btn--drive" href="https://drive.google.com/drive/folders/1h5XkDRCNNdgL5gWY54tiZXhuugVzHO-D?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View achievement evidence on Google Drive">
+                  <span>View Evidence (Drive) ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <!-- References -->
+        <div class="references card">
+          <div class="references__head">
+            <div class="card__icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 4h7l3 3v13H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" stroke="#6F8F63" stroke-width="1.8"/><path d="M14 4v3h3M9 12h5M9 16h5" stroke="#D98295" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div>
+              <h3 class="card__title">References (APA Style)</h3>
+              <p class="skill-bars__sub">Sources consulted for career research, security standards, and real-world context.</p>
+            </div>
+          </div>
+          <ol class="ref-list">
+            <li class="ref-list__item">
+              OWASP Foundation. (n.d.). <em>OWASP Internet of Things (IoT) Top 10</em>.
+              <a class="ref-link" href="https://owasp.org/www-project-internet-of-things/" target="_blank" rel="noopener noreferrer">https://owasp.org/www-project-internet-of-things/</a>
+            </li>
+            <li class="ref-list__item">
+              National Institute of Standards and Technology. (2023). <em>Guide to operational technology (OT) security</em> (NIST Special Publication 800-82 Rev. 3). U.S. Department of Commerce.
+              <a class="ref-link" href="https://doi.org/10.6028/NIST.SP.800-82r3" target="_blank" rel="noopener noreferrer">https://doi.org/10.6028/NIST.SP.800-82r3</a>
+            </li>
+            <li class="ref-list__item">
+              Personal Data Protection Commissioner, Malaysia. (2010). <em>Personal Data Protection Act 2010 (Act 709)</em>.
+              <a class="ref-link" href="https://www.pdp.gov.my/jpdpv2/laws-of-malaysia-pdpa/personal-data-protection-act-2010-act-709/" target="_blank" rel="noopener noreferrer">https://www.pdp.gov.my/.../personal-data-protection-act-2010-act-709/</a>
+            </li>
+            <li class="ref-list__item">
+              CompTIA. (n.d.). <em>CompTIA Security+ certification</em>.
+              <a class="ref-link" href="https://www.comptia.org/certifications/security" target="_blank" rel="noopener noreferrer">https://www.comptia.org/certifications/security</a>
+            </li>
+            <li class="ref-list__item">
+              Real OT/IoT Security job advertisement (LinkedIn). (n.d.). <em>Job posting (example 1)</em>.
+              <a class="ref-link" href="https://www.linkedin.com/jobs/view/4469845865/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/jobs/view/4469845865/</a>
+            </li>
+            <li class="ref-list__item">
+              Real OT/IoT Security job advertisement (LinkedIn). (n.d.). <em>Job posting (example 2)</em>.
+              <a class="ref-link" href="https://www.linkedin.com/jobs/view/4502918860/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/jobs/view/4502918860/</a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo"><span class="nav__brand-mark">✿</span> Irdina<span class="accent">.</span></p>
+        <p class="footer__tagline">Building smart systems that are safe, kind, and secure.</p>
+      </div>
+      <div class="footer__info">
+        <p><strong>Siti Irdina Masturah binti Mohd Samsul</strong> (082103)</p>
+        <p>Universiti Sultan Zainal Abidin (UniSZA)</p>
+        <p>CSA30203 &ndash; Special Topics in Computer Network Security</p>
+      </div>
+      <div class="footer__actions">
+        <a class="btn btn--outline btn--small" href="#home" id="back-to-top">
+          <span>Back to Top</span>
+          <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Siti Irdina Masturah. Crafted with care for my CSA30203 e-Portfolio.</p>
+      <p class="footer__note">Made with HTML, CSS &amp; vanilla JS <span aria-hidden="true">🌸</span></p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       LIGHTBOX MODAL (for evidence preview)
+       ========================================================= -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Evidence preview">
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox__dialog" role="document">
+      <div class="lightbox__bar">
+        <p class="lightbox__title" id="lightbox-title">Preview</p>
+        <button class="lightbox__close" id="lightbox-close" aria-label="Close preview">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__content" id="lightbox-content">
+        <!-- Image or iframe injected by JS -->
+      </div>
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
